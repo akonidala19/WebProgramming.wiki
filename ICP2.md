@@ -17,13 +17,21 @@ The below is the code snippet where I used all the tags
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/HTML%20Code.png)
 
+The below is the code snippet to show how I used iframe and video tags in HTML
+
+![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/videoCode.png)
+
 And the below are the screenshots of the html output page
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/HTML1.png)
 
-![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/HTML2.png)
+![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/video.png)
 
-As it was mentioned the image should be clickable, the below screenshots refers after the image has been clicked.
+As it was mentioned the image should be clickable , the below screenshots refers after the image has been clicked.
+
+![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/ClickableImage2.png)
+
+I also tried after clicking the image it should reflect to some other webpage, the below screenshots refers after the image has been clicked.
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/ClickImage.png)
 
