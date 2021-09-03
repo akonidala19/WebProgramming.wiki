@@ -43,7 +43,7 @@ As shown in the lesson plan in ImageI, add the notifications icon and image in t
 
 The below code snippet shows the HTML and CSS tags I used.
 
-![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/Googletaskcode.png)
+![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/GoogleTask1Code.png)
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/Csscode.png)
 
