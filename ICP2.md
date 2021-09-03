@@ -59,7 +59,7 @@ Each color grid should be 70 × 70
 
 The cube should be center-aligned
 
-I have choosen my own colors for the grid
+I have choosen my own colors for the grid and I have used div and span tags as it was mentioned in the lessonplan.
 
 The below code snippet shows the HTML and CSS tags I used.
 
