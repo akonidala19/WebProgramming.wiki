@@ -69,4 +69,8 @@ The below is the output screenshot for Grid task
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-2/Wiki%20Screenshots/Grid.png)
 
+Video Link for ICP2
+
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6c1eeeb6-f6ac-4ab9-a633-ad9801805a9c
+
 
