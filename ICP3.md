@@ -57,7 +57,7 @@ The output of the task is as below
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/17.png)
 
-After clicking on any of the image it is redirecting to the given github link
+After clicking on any of the image it is redirecting to the given github link which was given
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/15.png)
 
@@ -67,7 +67,7 @@ The below output shows the responsiveness of the page as I changed to mobile vie
 
 
 # Video Link for ICP3
-
+https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=29cdc35a-2dcb-4d61-9aa6-ada101656a94
 
 
 
