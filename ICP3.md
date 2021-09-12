@@ -55,7 +55,7 @@ The output of the task is as below
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/13.png)
 
-![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/14.png)
+![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/17.png)
 
 After clicking on any of the image it is redirecting to the given github link
 
