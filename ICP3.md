@@ -28,6 +28,8 @@ The output will be like below
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/6.png)
 
+When clicked on any of the button or image it shows the alert box with the status like below
+
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/7.png)
 
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP-3/wiki%20screenshots/8.png)
