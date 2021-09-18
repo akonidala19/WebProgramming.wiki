@@ -12,7 +12,7 @@ The undo function restores the image selected/ on which it is hovered.
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP4/screenshots/1.png)
 
 ### CSS Code
-https://github.com/akonidala19/WebProgramming/blob/main/ICP4/screenshots/3.png
+![](https://github.com/akonidala19/WebProgramming/blob/main/ICP4/screenshots/3.png)
 
 ### JavaScript Code
 ![](https://github.com/akonidala19/WebProgramming/blob/main/ICP4/screenshots/2.png)
