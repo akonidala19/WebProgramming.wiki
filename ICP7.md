@@ -1,6 +1,6 @@
 # Web_Lesson7: MEAN Stack
 ## Name: Ashwini Reddy Konidala
-##ICP Group number: 3
+## ICP Group number: 3
 
 ## Lesson Overview:
 In this lesson, we are going to discuss MongoDB, Express.js, NodeJS, and MEAN stack.
