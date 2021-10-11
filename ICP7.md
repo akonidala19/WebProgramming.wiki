@@ -1,5 +1,6 @@
 # Web_Lesson7: MEAN Stack
 ## Name: Ashwini Reddy Konidala
+##ICP Group number: 3
 
 ## Lesson Overview:
 In this lesson, we are going to discuss MongoDB, Express.js, NodeJS, and MEAN stack.
@@ -17,7 +18,6 @@ https://github.com/UMKC-APL-WebMobileProgramming/ICP7-akonidala19
 ## Source Code:
 https://github.com/UMKC-APL-WebMobileProgramming/ICP7-akonidala19/tree/main/ICP-7/Web_Lesson7/LibraryManagementSystem
 
-##ICP Group number: 3
 
 ## Instructions to execute Source Code:
 ### LibraryManagementSystem
@@ -119,4 +119,4 @@ After clicking the delete button, the record gets deleted both in the list view 
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-7/Web_Lesson7/Documentation/28.PNG)
 
 
-## Video Link: 
+## Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e18f865d-0f33-4139-b0c1-adbe0052b8de&start=302.501691
