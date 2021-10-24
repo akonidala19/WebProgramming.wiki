@@ -1,11 +1,16 @@
 # Web_Lesson8: Android Studio
-Name: Ashwini Reddy Konidala
-ICP Group number: 3
+
+### Name: Ashwini Reddy Konidala
+
+### ICP Group number: 3
 
 # Github repository Link:
 https://github.com/UMKC-APL-WebMobileProgramming/ICP8-akonidala19
 
-# Partner Name : Rishmitha Chennupati
+# Partner Details
+
+###  Name : Rishmitha Chennupati
+
 # Partner's Github repository Link:
 
 # Source Code:
