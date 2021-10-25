@@ -13,6 +13,8 @@ https://github.com/UMKC-APL-WebMobileProgramming/ICP8-akonidala19
 
 # Partner's Github repository Link:
 
+https://github.com/UMKC-APL-WebMobileProgramming/ICP8-RishmithaChennupati
+
 # Source Code:
 https://github.com/UMKC-APL-WebMobileProgramming/ICP8-akonidala19/tree/main/ICP8/source%20code
 
