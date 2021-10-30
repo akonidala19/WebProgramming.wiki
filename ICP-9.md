@@ -11,7 +11,7 @@ https://github.com/UMKC-APL-WebMobileProgramming/ICP9-akonidala19
 ### Name : Rishmitha Chennupati
 
 # Partner's Github repository Link:
-https://github.com/UMKC-APL-WebMobileProgramming/ICP8-RishmithaChennupati
+https://github.com/UMKC-APL-WebMobileProgramming/ICP9-RishmithaChennupati
 
 # Source Code:
 https://github.com/UMKC-APL-WebMobileProgramming/ICP9-akonidala19/tree/main/ICP9/Source
@@ -28,7 +28,7 @@ Order button on both screens will send summary to email.
 
 The Mainactivity.java page has a method where it has a search button on clicking on that it should navigate to the orderactivity page.
 
-![](https://github.com/akonidala19/WebProgramming/tree/main/ICP9/ICP9/screenshots)
+![](https://github.com/akonidala19/WebProgramming/blob/main/ICP9/ICP9/screenshots/1.png)
 
 In the mainactivity.xml page I have drag and dropped a plaintext and button elements.
 
