@@ -19,9 +19,13 @@ https://github.com/UMKC-APL-WebMobileProgramming/ICP9-akonidala19/tree/main/ICP9
 # Task 1
 
 Create an application (Pizza Ordering App)
+
 Create an order page with checked boxes
+
 User can choose different types of toppings
+
 Summary button will navigate user to order summary page
+
 Order button on both screens will send summary to email.
 
 # Screenshots
