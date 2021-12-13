@@ -12,7 +12,7 @@
 
 . Partner Email : rchxc@umsystem.edu
 
-. Partner Repository :
+. Partner Repository : https://github.com/UMKC-APL-WebMobileProgramming/ICP14-RishmithaChennupati
 
 # My Github, Video and source code links:
 
